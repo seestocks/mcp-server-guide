@@ -33,7 +33,7 @@ The tools chain through the product `id` returned by `buscar_productos`.
 
 ### ChatGPT
 
-Search for **SeeStocks** in the ChatGPT app directory (coming soon).
+Search for **SeeStocks** in the ChatGPT app directory, or open it directly: https://chatgpt.com/plugins/plugin_asdk_app_6b0491c2d7ec81919695d6011503df9c
 
 ### Claude Code
 
