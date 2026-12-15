@@ -28,8 +28,9 @@ The tools chain through the product `id` returned by `buscar_productos`.
 
 ### Claude (web, desktop and mobile)
 
-1. Open **Settings → Connectors** and choose **Add custom connector**.
-2. Name: `SeeStocks`. URL: `https://es.seestocks.com/mcp`. No sign-in is needed.
+Search for **SeeStocks** in the Claude connectors directory, or open it directly: https://claude.ai/directory/connectors/seestocks
+
+You can also add it as a custom connector: open **Settings → Connectors**, choose **Add custom connector**, name it `SeeStocks` and use the URL `https://es.seestocks.com/mcp`. No sign-in is needed.
 
 ### ChatGPT
 
